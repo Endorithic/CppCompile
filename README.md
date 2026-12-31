@@ -1,5 +1,6 @@
 # CppCompile
-A VERY SIMPLE AND STUPID way to make C++ compilation scripts using Python.
+A VERY SIMPLE AND STUPID way to make C++ compilation scripts using Python.  
+***NOTE: Ignitec kinda works now so I don't need this stupid thing***
 
 ## What is this for?
 So, as a simple check of my GitHub profile can show you, I don't like the process
